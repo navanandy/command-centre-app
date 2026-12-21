@@ -1,0 +1,5 @@
+TweetNaCl / tweetnacl.js
+Public domain.
+Ported in 2014 by Dmitry Chestnykh and Devi Mandiri.
+Implementation derived from TweetNaCl version 20140427.
+http://tweetnacl.cr.yp.to/

@@ -1,0 +1,2 @@
+jspdf@2.5.2
+tweetnacl@1.0.3
