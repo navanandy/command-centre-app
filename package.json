@@ -1,0 +1,16 @@
+{
+  "name": "command-centre",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Offline quoting and invoicing for trades. No build step is required to run the app.",
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "licence:keypair": "node tools/make-keypair.mjs",
+    "licence:make": "node tools/make-licence.mjs"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  }
+}

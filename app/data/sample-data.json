@@ -1,0 +1,332 @@
+{
+  "leads": [
+    {
+      "id": "sample-lead-a",
+      "source": "direct",
+      "name": "Sample Customer A",
+      "phone": "",
+      "email": "",
+      "jobType": "Roof repair",
+      "location": "1 Sample Road, Sampletown",
+      "quoteCents": 90000,
+      "notes": "Fictional sample. Slates displaced on the front slope.",
+      "priority": "high",
+      "status": "new",
+      "followUpOffset": 0,
+      "createdOffset": -1
+    },
+    {
+      "id": "sample-lead-b",
+      "source": "referral",
+      "name": "Sample Customer B",
+      "phone": "",
+      "email": "",
+      "jobType": "Flat roof",
+      "location": "2 Sample Road, Sampletown",
+      "quoteCents": 260000,
+      "notes": "Fictional sample. Flat roof on a rear extension.",
+      "priority": "high",
+      "status": "quoted",
+      "followUpOffset": 3,
+      "createdOffset": -6
+    },
+    {
+      "id": "sample-lead-c",
+      "source": "facebook",
+      "name": "Sample Customer C",
+      "phone": "",
+      "email": "",
+      "jobType": "Gutters",
+      "location": "3 Sample Road, Sampletown",
+      "quoteCents": 24000,
+      "notes": "Fictional sample. Gutters overflowing at the porch.",
+      "priority": "high",
+      "status": "follow-up",
+      "followUpOffset": 0,
+      "createdOffset": -4
+    },
+    {
+      "id": "sample-lead-d",
+      "source": "donedeal",
+      "name": "Sample Customer D",
+      "phone": "",
+      "email": "",
+      "jobType": "Garden building",
+      "location": "4 Sample Road, Sampletown",
+      "quoteCents": 1300000,
+      "notes": "Fictional sample. Garden room, block build.",
+      "priority": "normal",
+      "status": "won",
+      "followUpOffset": null,
+      "createdOffset": -20
+    },
+    {
+      "id": "sample-lead-e",
+      "source": "instagram",
+      "name": "Sample Customer E",
+      "phone": "",
+      "email": "",
+      "jobType": "Interior painting",
+      "location": "5 Sample Road, Sampletown",
+      "quoteCents": 320000,
+      "notes": "Fictional sample. Customer went another way.",
+      "priority": "low",
+      "status": "lost",
+      "followUpOffset": null,
+      "createdOffset": -12
+    }
+  ],
+  "documents": [
+    {
+      "id": "sample-doc-quote",
+      "type": "quote",
+      "status": "sent",
+      "number": "Q-{YEAR}-0001",
+      "locked": false,
+      "leadId": "sample-lead-b",
+      "quoteId": null,
+      "invoiceKind": "full",
+      "voidReason": "",
+      "issueOffset": -2,
+      "validOffset": 28,
+      "dueOffset": 12,
+      "paymentTerms": "14",
+      "depositPercent": 30,
+      "footer": "",
+      "jobDescription": "Torch-on felt to the rear flat roof, including upstands.",
+      "notes": "Fictional sample quote.",
+      "customer": {
+        "name": "Sample Customer B",
+        "address": "2 Sample Road\nSampletown",
+        "eircode": "",
+        "phone": "",
+        "email": "",
+        "siteAddress": ""
+      },
+      "lines": [
+        {
+          "id": "sample-line-b",
+          "description": "Flat roof, 20 m\u00b2 at the sample rate",
+          "quantity": 1,
+          "unit": "job",
+          "unitPriceCents": 260000,
+          "vatRate": 13.5,
+          "discountType": "none",
+          "discountValue": 0
+        }
+      ],
+      "discount": {
+        "type": "none",
+        "value": 0
+      },
+      "vatReverseCharge": false,
+      "payments": []
+    },
+    {
+      "id": "sample-doc-part",
+      "type": "invoice",
+      "status": "issued",
+      "number": "INV-{YEAR}-0001",
+      "locked": true,
+      "leadId": "sample-lead-d",
+      "quoteId": null,
+      "invoiceKind": "full",
+      "voidReason": "",
+      "issueOffset": -10,
+      "validOffset": 20,
+      "dueOffset": 20,
+      "paymentTerms": "30",
+      "depositPercent": 0,
+      "footer": "",
+      "jobDescription": "Garden building, block, fictional sample.",
+      "notes": "Part payment recorded.",
+      "customer": {
+        "name": "Sample Customer D",
+        "address": "4 Sample Road\nSampletown",
+        "eircode": "",
+        "phone": "",
+        "email": "",
+        "siteAddress": ""
+      },
+      "lines": [
+        {
+          "id": "sample-line-d",
+          "description": "Garden building, block, about 20 m\u00b2",
+          "quantity": 1,
+          "unit": "job",
+          "unitPriceCents": 1300000,
+          "vatRate": 13.5,
+          "discountType": "none",
+          "discountValue": 0
+        }
+      ],
+      "discount": {
+        "type": "none",
+        "value": 0
+      },
+      "vatReverseCharge": false,
+      "payments": [
+        {
+          "id": "sample-pay-d",
+          "dateOffset": -8,
+          "amountCents": 500000,
+          "method": "bank transfer"
+        }
+      ]
+    },
+    {
+      "id": "sample-doc-overdue",
+      "type": "invoice",
+      "status": "issued",
+      "number": "INV-{YEAR}-0002",
+      "locked": true,
+      "leadId": "sample-lead-c",
+      "quoteId": null,
+      "invoiceKind": "full",
+      "voidReason": "",
+      "issueOffset": -20,
+      "validOffset": 10,
+      "dueOffset": -5,
+      "paymentTerms": "14",
+      "depositPercent": 0,
+      "footer": "",
+      "jobDescription": "Clean and repair gutters to the front.",
+      "notes": "Fictional overdue invoice.",
+      "customer": {
+        "name": "\u00c1ine Sample",
+        "address": "3 Sample Road\nSampletown",
+        "eircode": "",
+        "phone": "",
+        "email": "",
+        "siteAddress": ""
+      },
+      "lines": [
+        {
+          "id": "sample-line-c",
+          "description": "Gutter clean and minor repair",
+          "quantity": 1,
+          "unit": "job",
+          "unitPriceCents": 24000,
+          "vatRate": 13.5,
+          "discountType": "none",
+          "discountValue": 0
+        },
+        {
+          "id": "sample-line-c2",
+          "description": "Downpipe, supply and fit",
+          "quantity": 1,
+          "unit": "item",
+          "unitPriceCents": 18000,
+          "vatRate": 23,
+          "discountType": "none",
+          "discountValue": 0
+        }
+      ],
+      "discount": {
+        "type": "none",
+        "value": 0
+      },
+      "vatReverseCharge": false,
+      "payments": []
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "sample-opp-1",
+      "reference": "SAMPLE-0001",
+      "address": "6 Sample Road, Sampletown",
+      "note": "Fictional sample. Noted from a local notice, not a live feed.",
+      "createdOffset": -3
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl-first",
+      "title": "First response",
+      "category": "first",
+      "text": "Hi [Name],\n\nThanks for the message about the [Job] in [Area].\n\nFrom what you described, a guide price is [Price]. That can move once the job is seen on site.\n\nI can call out for a look, free of charge, if that is useful.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-marketplace",
+      "title": "Marketplace enquiry",
+      "category": "first",
+      "text": "Hi [Name],\n\nI saw your listing about the [Job]. I cover [Area].\n\nA guide price is [Price] for the work described. I can usually fit a visit in this week.\n\nMessage me here if you would like a time.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-classified",
+      "title": "Classified listing reply",
+      "category": "first",
+      "text": "Hello,\n\nI am replying about your classified listing for [Job] in [Area].\n\nA guide price for the work described is [Price]. I can visit to confirm the figure. The visit is free.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-opportunity",
+      "title": "Opportunity note",
+      "category": "first",
+      "text": "Good morning [Name],\n\nI saw that work may be planned at [Address] ([Reference]).\n\nI price [Job] for customers in [Area]. If you would like a quote when you are ready, reply to this message.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-followup",
+      "title": "Follow-up, no reply",
+      "category": "follow-up",
+      "text": "Hi [Name],\n\nI am following up on my note from [Date] about the [Job] at [Area].\n\nHappy to help if you are still looking. If you have already arranged it, no problem at all.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-quote-followup",
+      "title": "Follow-up, quote sent",
+      "category": "follow-up",
+      "text": "Hi [Name],\n\nI am checking in on quote [Number] sent on [Date] for the [Job].\n\nTell me if you want anything changed. I have time around [Date] if you want to go ahead.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-won",
+      "title": "Job confirmed",
+      "category": "won",
+      "text": "Hi [Name],\n\nConfirming the job:\n\n- Work: [Job]\n- Start: [Date]\n- Guide price: [Price]\n- Payment: [Terms]\n\nI will message you the day before we start.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-review",
+      "title": "Review request",
+      "category": "review",
+      "text": "Hi [Name],\n\nGlad the [Job] is finished.\n\nIf you have a minute, a short review helps a small local business: [Review link]\n\nThank you,\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-social",
+      "title": "Social message",
+      "category": "first",
+      "text": "Hello,\n\nI saw your post about [Job] in [Area]. I can give a guide price from a few details, or call out for a look.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-seasonal",
+      "title": "Seasonal note",
+      "category": "promo",
+      "text": "Hi [Name],\n\nI have a few open days over the coming weeks.\n\nIf you have been waiting on roofing, gutters, painting or repairs, I can price them now.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    },
+    {
+      "id": "tpl-reminder",
+      "title": "Payment reminder",
+      "category": "payment",
+      "text": "Hi [Name],\n\nThis is a reminder that invoice [Number] for [Balance] was due on [Due].\n\nIf you have already paid, please ignore this note. If not, you can pay by the method on the invoice.\n\n[Your name]",
+      "sample": true,
+      "updatedAt": null
+    }
+  ]
+}

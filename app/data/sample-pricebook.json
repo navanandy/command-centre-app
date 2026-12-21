@@ -1,0 +1,1954 @@
+{
+  "jobs": [
+    {
+      "id": "roof-replace",
+      "group": "Pitched roofing",
+      "label": "Roof replacement (pitched, slate)",
+      "smallCents": 950000,
+      "mediumCents": 1600000,
+      "largeCents": 2600000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "roof-repair",
+      "group": "Pitched roofing",
+      "label": "Roof repair / patch",
+      "smallCents": 45000,
+      "mediumCents": 90000,
+      "largeCents": 160000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "leadwork",
+      "group": "Pitched roofing",
+      "label": "Lead flashing / valley lead",
+      "smallCents": 35000,
+      "mediumCents": 65000,
+      "largeCents": 120000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "ridging",
+      "group": "Pitched roofing",
+      "label": "Ridge tiles / capping (full run)",
+      "smallCents": 60000,
+      "mediumCents": 110000,
+      "largeCents": 190000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "chimney-clean",
+      "group": "Pitched roofing",
+      "label": "Chimney sweep / clean",
+      "smallCents": 8000,
+      "mediumCents": 8000,
+      "largeCents": 8000,
+      "unitNote": "per chimney",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "chimney-repair",
+      "group": "Pitched roofing",
+      "label": "Chimney repointing / flashing",
+      "smallCents": 35000,
+      "mediumCents": 65000,
+      "largeCents": 100000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "chimney-rebuild",
+      "group": "Pitched roofing",
+      "label": "Chimney rebuild (full)",
+      "smallCents": 220000,
+      "mediumCents": 350000,
+      "largeCents": 550000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "skylight",
+      "group": "Pitched roofing",
+      "label": "Velux / skylight installation",
+      "smallCents": 90000,
+      "mediumCents": 140000,
+      "largeCents": 200000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "flat-roof-torch",
+      "group": "Flat roofing",
+      "label": "Flat roof \u2014 torch-on felt",
+      "smallCents": 180000,
+      "mediumCents": 320000,
+      "largeCents": 550000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "flat-roof-epdm",
+      "group": "Flat roofing",
+      "label": "Flat roof \u2014 EPDM rubber",
+      "smallCents": 220000,
+      "mediumCents": 400000,
+      "largeCents": 700000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "gutters-clean",
+      "group": "Gutters, fascia and soffit",
+      "label": "Gutters \u2014 clean and repair",
+      "smallCents": 16000,
+      "mediumCents": 24000,
+      "largeCents": 38000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "gutters-replace",
+      "group": "Gutters, fascia and soffit",
+      "label": "Gutters \u2014 full replace (uPVC)",
+      "smallCents": 90000,
+      "mediumCents": 150000,
+      "largeCents": 260000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "fascia-soffit",
+      "group": "Gutters, fascia and soffit",
+      "label": "Fascia and soffit replacement",
+      "smallCents": 140000,
+      "mediumCents": 240000,
+      "largeCents": 380000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "gutters-fascia",
+      "group": "Gutters, fascia and soffit",
+      "label": "Gutters, fascia and soffit (full)",
+      "smallCents": 220000,
+      "mediumCents": 350000,
+      "largeCents": 550000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "extension-single",
+      "group": "Extensions and building",
+      "label": "Single storey extension",
+      "smallCents": 6500000,
+      "mediumCents": 9500000,
+      "largeCents": 14000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "extension-double",
+      "group": "Extensions and building",
+      "label": "Double storey extension",
+      "smallCents": 10000000,
+      "mediumCents": 14500000,
+      "largeCents": 21000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garage-conversion",
+      "group": "Extensions and building",
+      "label": "Garage conversion",
+      "smallCents": 1400000,
+      "mediumCents": 2000000,
+      "largeCents": 3000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "attic-conversion",
+      "group": "Extensions and building",
+      "label": "Attic conversion",
+      "smallCents": 3000000,
+      "mediumCents": 4200000,
+      "largeCents": 6000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "attic-dormer",
+      "group": "Extensions and building",
+      "label": "Attic and dormer extension",
+      "smallCents": 4200000,
+      "mediumCents": 5800000,
+      "largeCents": 8000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-block-sm",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 block (small, about 12 m\u00b2)",
+      "smallCents": 850000,
+      "mediumCents": 850000,
+      "largeCents": 850000,
+      "unitNote": "guide price, about 12 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-block-med",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 block (medium, about 25 m\u00b2)",
+      "smallCents": 1650000,
+      "mediumCents": 1650000,
+      "largeCents": 1650000,
+      "unitNote": "guide price, about 25 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-block-lg",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 block (large, about 40 m\u00b2)",
+      "smallCents": 2600000,
+      "mediumCents": 2600000,
+      "largeCents": 2600000,
+      "unitNote": "guide price, about 40 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-timber-sm",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 timber frame (small, about 12 m\u00b2)",
+      "smallCents": 550000,
+      "mediumCents": 550000,
+      "largeCents": 550000,
+      "unitNote": "guide price, about 12 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-timber-med",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 timber frame (medium, about 25 m\u00b2)",
+      "smallCents": 1050000,
+      "mediumCents": 1050000,
+      "largeCents": 1050000,
+      "unitNote": "guide price, about 25 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-timber-lg",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 timber frame (large, about 40 m\u00b2)",
+      "smallCents": 1600000,
+      "mediumCents": 1600000,
+      "largeCents": 1600000,
+      "unitNote": "guide price, about 40 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-steel-sm",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 steel frame (small, about 12 m\u00b2)",
+      "smallCents": 650000,
+      "mediumCents": 650000,
+      "largeCents": 650000,
+      "unitNote": "sample steel-frame guide, about 12 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-steel-med",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 steel frame (medium, about 25 m\u00b2)",
+      "smallCents": 1350000,
+      "mediumCents": 1350000,
+      "largeCents": 1350000,
+      "unitNote": "sample steel-frame guide, about 25 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-steel-lg",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 steel frame (large, about 40 m\u00b2)",
+      "smallCents": 2160000,
+      "mediumCents": 2160000,
+      "largeCents": 2160000,
+      "unitNote": "sample steel-frame guide, about 40 m\u00b2",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "blockwork-found",
+      "group": "Blockwork",
+      "label": "Blockwork \u2014 foundations / footings",
+      "smallCents": 280000,
+      "mediumCents": 550000,
+      "largeCents": 950000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "blockwork-walls",
+      "group": "Blockwork",
+      "label": "Blockwork \u2014 external cavity walls",
+      "smallCents": 350000,
+      "mediumCents": 700000,
+      "largeCents": 1400000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "blockwork-internal",
+      "group": "Blockwork",
+      "label": "Blockwork \u2014 internal partition walls",
+      "smallCents": 180000,
+      "mediumCents": 350000,
+      "largeCents": 650000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "blockwork-garden",
+      "group": "Blockwork",
+      "label": "Blockwork \u2014 garden / boundary walls",
+      "smallCents": 120000,
+      "mediumCents": 280000,
+      "largeCents": 500000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "driveway-tarmac",
+      "group": "Driveways",
+      "label": "Driveway \u2014 tarmac",
+      "smallCents": 320000,
+      "mediumCents": 550000,
+      "largeCents": 900000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "driveway-block",
+      "group": "Driveways",
+      "label": "Driveway \u2014 block paving",
+      "smallCents": 500000,
+      "mediumCents": 900000,
+      "largeCents": 1500000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "driveway-resin",
+      "group": "Driveways",
+      "label": "Driveway \u2014 resin bound",
+      "smallCents": 450000,
+      "mediumCents": 750000,
+      "largeCents": 1300000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "patio-paving",
+      "group": "Patios",
+      "label": "Patio \u2014 natural stone / paving",
+      "smallCents": 250000,
+      "mediumCents": 500000,
+      "largeCents": 900000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "patio-decking",
+      "group": "Patios",
+      "label": "Patio \u2014 timber decking",
+      "smallCents": 200000,
+      "mediumCents": 400000,
+      "largeCents": 700000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "fencing-timber",
+      "group": "Fencing",
+      "label": "Fencing \u2014 timber panel",
+      "smallCents": 90000,
+      "mediumCents": 180000,
+      "largeCents": 350000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "fencing-block",
+      "group": "Fencing",
+      "label": "Fencing \u2014 block or brick pillars",
+      "smallCents": 220000,
+      "mediumCents": 450000,
+      "largeCents": 800000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "garden-clearance",
+      "group": "Landscaping",
+      "label": "Garden clearance",
+      "smallCents": 30000,
+      "mediumCents": 50000,
+      "largeCents": 85000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "landscaping",
+      "group": "Landscaping",
+      "label": "Landscaping (full)",
+      "smallCents": 350000,
+      "mediumCents": 750000,
+      "largeCents": 1800000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "painting-interior",
+      "group": "Interior",
+      "label": "Interior painting \u2014 full house",
+      "smallCents": 320000,
+      "mediumCents": 550000,
+      "largeCents": 900000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "painting-room",
+      "group": "Interior",
+      "label": "Interior painting \u2014 per room",
+      "smallCents": 38000,
+      "mediumCents": 48000,
+      "largeCents": 65000,
+      "unitNote": "per room",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "bathroom",
+      "group": "Interior",
+      "label": "Bathroom renovation",
+      "smallCents": 750000,
+      "mediumCents": 1400000,
+      "largeCents": 2400000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "ensuite",
+      "group": "Interior",
+      "label": "Ensuite / wet room",
+      "smallCents": 550000,
+      "mediumCents": 950000,
+      "largeCents": 1600000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "kitchen",
+      "group": "Interior",
+      "label": "Kitchen renovation",
+      "smallCents": 900000,
+      "mediumCents": 1800000,
+      "largeCents": 3500000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "flooring-laminate",
+      "group": "Interior",
+      "label": "Flooring \u2014 laminate / LVT",
+      "smallCents": 220000,
+      "mediumCents": 400000,
+      "largeCents": 700000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "flooring-tile",
+      "group": "Interior",
+      "label": "Flooring \u2014 tile",
+      "smallCents": 280000,
+      "mediumCents": 550000,
+      "largeCents": 950000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "stud-partition",
+      "group": "Interior",
+      "label": "Stud partition wall",
+      "smallCents": 60000,
+      "mediumCents": 100000,
+      "largeCents": 180000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "plastering-full",
+      "group": "Plastering",
+      "label": "Plastering \u2014 full house skim",
+      "smallCents": 350000,
+      "mediumCents": 600000,
+      "largeCents": 1000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "plastering-room",
+      "group": "Plastering",
+      "label": "Plastering \u2014 per room",
+      "smallCents": 45000,
+      "mediumCents": 60000,
+      "largeCents": 90000,
+      "unitNote": "per room",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "tiling",
+      "group": "Tiling",
+      "label": "Tiling (walls / floor)",
+      "smallCents": 140000,
+      "mediumCents": 280000,
+      "largeCents": 500000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "insulation-wall",
+      "group": "Insulation",
+      "label": "Insulation \u2014 wall cavity / board",
+      "smallCents": 280000,
+      "mediumCents": 500000,
+      "largeCents": 850000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "insulation-attic",
+      "group": "Insulation",
+      "label": "Insulation \u2014 attic / roof",
+      "smallCents": 90000,
+      "mediumCents": 150000,
+      "largeCents": 250000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "dry-lining",
+      "group": "Insulation",
+      "label": "Dry lining / internal wall insulation",
+      "smallCents": 350000,
+      "mediumCents": 650000,
+      "largeCents": 1100000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "door-internal",
+      "group": "Doors and windows",
+      "label": "Internal door (supply and fit)",
+      "smallCents": 35000,
+      "mediumCents": 35000,
+      "largeCents": 35000,
+      "unitNote": "per door",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "door-external",
+      "group": "Doors and windows",
+      "label": "External door (supply and fit)",
+      "smallCents": 120000,
+      "mediumCents": 160000,
+      "largeCents": 250000,
+      "unitNote": "per door",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "windows-replace",
+      "group": "Doors and windows",
+      "label": "Window replacement",
+      "smallCents": 65000,
+      "mediumCents": 70000,
+      "largeCents": 90000,
+      "unitNote": "per window",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "painting-exterior",
+      "group": "Exterior",
+      "label": "Exterior painting",
+      "smallCents": 350000,
+      "mediumCents": 600000,
+      "largeCents": 1000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "render-exterior",
+      "group": "Exterior",
+      "label": "External render / pebbledash",
+      "smallCents": 450000,
+      "mediumCents": 800000,
+      "largeCents": 1400000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "power-wash",
+      "group": "Exterior",
+      "label": "Power washing",
+      "smallCents": 18000,
+      "mediumCents": 30000,
+      "largeCents": 48000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "window-clean",
+      "group": "Exterior",
+      "label": "Window cleaning (one-off)",
+      "smallCents": 8000,
+      "mediumCents": 13000,
+      "largeCents": 20000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "handyman",
+      "group": "Labour",
+      "label": "Handyman / odd jobs",
+      "smallCents": 40000,
+      "mediumCents": 40000,
+      "largeCents": 40000,
+      "unitNote": "per day",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "day-tradesman",
+      "group": "Labour",
+      "label": "Tradesman day rate",
+      "smallCents": 40000,
+      "mediumCents": 40000,
+      "largeCents": 40000,
+      "unitNote": "per day",
+      "sample": true,
+      "calculator": "day"
+    },
+    {
+      "id": "day-labourer",
+      "group": "Labour",
+      "label": "Labourer day rate",
+      "smallCents": 25000,
+      "mediumCents": 25000,
+      "largeCents": 25000,
+      "unitNote": "per day",
+      "sample": true,
+      "calculator": "day"
+    },
+    {
+      "id": "day-mixed",
+      "group": "Labour",
+      "label": "Mixed crew (tradesman and labourer)",
+      "smallCents": 65000,
+      "mediumCents": 65000,
+      "largeCents": 65000,
+      "unitNote": "per day",
+      "sample": true,
+      "calculator": "day"
+    },
+    {
+      "id": "skip-hire",
+      "group": "Skips and scaffolding",
+      "label": "Skip hire (standard, 7 days)",
+      "smallCents": 28000,
+      "mediumCents": 38000,
+      "largeCents": 48000,
+      "unitNote": "per skip",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "scaffolding",
+      "group": "Skips and scaffolding",
+      "label": "Scaffolding",
+      "smallCents": 80000,
+      "mediumCents": 140000,
+      "largeCents": 220000,
+      "unitNote": "per week",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "roof-slates",
+      "group": "Pitched roofing",
+      "label": "Roof \u2014 price by slate count",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "slate"
+    },
+    {
+      "id": "flat-roof-sqm",
+      "group": "Flat roofing",
+      "label": "Flat roof \u2014 price by square metre",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "flat"
+    },
+    {
+      "id": "garden-sqm",
+      "group": "Garden buildings",
+      "label": "Garden building \u2014 price by square metre",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "garden"
+    },
+    {
+      "id": "day-rate",
+      "group": "Labour",
+      "label": "Day rate \u2014 tradesman and labourer",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "day"
+    }
+  ],
+  "calculators": {
+    "slate": {
+      "pricePerSlateCents": 130,
+      "sample": true,
+      "extras": [
+        {
+          "id": "slate-ridge",
+          "label": "Ridge and hip tiles",
+          "amountCents": 110000,
+          "sample": true
+        },
+        {
+          "id": "slate-lead",
+          "label": "Lead and flashing",
+          "amountCents": 65000,
+          "sample": true
+        },
+        {
+          "id": "slate-trims",
+          "label": "Verge trims",
+          "amountCents": 20000,
+          "sample": true
+        }
+      ]
+    },
+    "flat": {
+      "ratePerM2Cents": 13000,
+      "sample": true,
+      "extras": [
+        {
+          "id": "flat-lead",
+          "label": "Lead upstands",
+          "amountCents": 45000,
+          "sample": true
+        },
+        {
+          "id": "flat-trims",
+          "label": "Drip trims",
+          "amountCents": 18000,
+          "sample": true
+        }
+      ]
+    },
+    "garden": {
+      "sample": true,
+      "rates": [
+        {
+          "id": "block",
+          "label": "Block",
+          "ratePerM2Cents": 65000,
+          "sample": true
+        },
+        {
+          "id": "timber",
+          "label": "Timber frame",
+          "ratePerM2Cents": 42000,
+          "sample": true
+        },
+        {
+          "id": "steel",
+          "label": "Steel frame",
+          "ratePerM2Cents": 54000,
+          "sample": true
+        }
+      ],
+      "extras": [
+        {
+          "id": "gb-electric",
+          "label": "Electrics",
+          "amountCents": 150000,
+          "sample": true
+        },
+        {
+          "id": "gb-plumbing",
+          "label": "Plumbing",
+          "amountCents": 200000,
+          "sample": true
+        },
+        {
+          "id": "gb-insulate",
+          "label": "Insulation",
+          "amountCents": 80000,
+          "sample": true
+        }
+      ]
+    },
+    "day": {
+      "tradeCents": 40000,
+      "labourCents": 25000,
+      "sample": true
+    }
+  },
+  "addons": [
+    {
+      "id": "contingency",
+      "category": "General",
+      "label": "Contingency for unseen extras",
+      "kind": "percent",
+      "amountCents": 0,
+      "percent": 10,
+      "defaultOn": true,
+      "sample": true
+    },
+    {
+      "id": "skip-hire",
+      "category": "General",
+      "label": "Skip hire",
+      "kind": "fixed",
+      "amountCents": 28000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "large-skip",
+      "category": "General",
+      "label": "Large skip hire",
+      "kind": "fixed",
+      "amountCents": 42000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "scaffold-1",
+      "category": "General",
+      "label": "Scaffolding 1 week",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "scaffold-2",
+      "category": "General",
+      "label": "Scaffolding 2 weeks",
+      "kind": "fixed",
+      "amountCents": 140000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "access",
+      "category": "General",
+      "label": "Access difficulty \u2014 narrow or steep",
+      "kind": "fixed",
+      "amountCents": 30000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "structural",
+      "category": "General",
+      "label": "Structural issue found",
+      "kind": "fixed",
+      "amountCents": 75000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "asbestos",
+      "category": "General",
+      "label": "Asbestos removal",
+      "kind": "fixed",
+      "amountCents": 120000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "waste",
+      "category": "General",
+      "label": "Waste disposal",
+      "kind": "fixed",
+      "amountCents": 50000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "waste-extra",
+      "category": "General",
+      "label": "Waste disposal \u2014 extra",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "larger",
+      "category": "General",
+      "label": "Site larger than described",
+      "kind": "fixed",
+      "amountCents": 50000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "permit",
+      "category": "General",
+      "label": "Permit / compliance fee",
+      "kind": "fixed",
+      "amountCents": 20000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "rotten-rafters",
+      "category": "Roofing",
+      "label": "Rotten rafter replacement",
+      "kind": "fixed",
+      "amountCents": 45000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "battens",
+      "category": "Roofing",
+      "label": "Damaged batten replacement",
+      "kind": "fixed",
+      "amountCents": 32000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-felt",
+      "category": "Roofing",
+      "label": "Extra layer of old felt removal",
+      "kind": "fixed",
+      "amountCents": 28000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "lead-flashing",
+      "category": "Roofing",
+      "label": "Lead flashing",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-lead",
+      "category": "Roofing",
+      "label": "Additional lead flashing",
+      "kind": "fixed",
+      "amountCents": 40000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "valley-lead",
+      "category": "Roofing",
+      "label": "Valley lead replacement",
+      "kind": "fixed",
+      "amountCents": 55000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "ridge-tiles",
+      "category": "Roofing",
+      "label": "Ridge tiles",
+      "kind": "fixed",
+      "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "chimney-repoint",
+      "category": "Roofing",
+      "label": "Chimney repointing",
+      "kind": "fixed",
+      "amountCents": 40000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "chimney-rebuild-addon",
+      "category": "Roofing",
+      "label": "Chimney stack rebuild",
+      "kind": "fixed",
+      "amountCents": 220000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "fascia-rot",
+      "category": "Roofing",
+      "label": "Fascia rot \u2014 worse than visible",
+      "kind": "fixed",
+      "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "felt-under",
+      "category": "Roofing",
+      "label": "Felt underlayer replacement",
+      "kind": "fixed",
+      "amountCents": 38000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "deck",
+      "category": "Roofing",
+      "label": "Flat roof deck replacement",
+      "kind": "fixed",
+      "amountCents": 90000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-slates",
+      "category": "Roofing",
+      "label": "More slates missing than quoted",
+      "kind": "fixed",
+      "amountCents": 39000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "gutter-damage",
+      "category": "Roofing",
+      "label": "Gutter damage found",
+      "kind": "fixed",
+      "amountCents": 24000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "downpipe",
+      "category": "Roofing",
+      "label": "Downpipe replacement",
+      "kind": "fixed",
+      "amountCents": 18000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "verge-trims",
+      "category": "Roofing",
+      "label": "Verge trims",
+      "kind": "fixed",
+      "amountCents": 20000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "poor-ground",
+      "category": "Extensions",
+      "label": "Ground conditions poor \u2014 extra foundation",
+      "kind": "fixed",
+      "amountCents": 180000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "rock",
+      "category": "Extensions",
+      "label": "Rock encountered in excavation",
+      "kind": "fixed",
+      "amountCents": 220000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "drain-diversion",
+      "category": "Extensions",
+      "label": "Existing drain diversion",
+      "kind": "fixed",
+      "amountCents": 95000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "wall-condition",
+      "category": "Extensions",
+      "label": "Existing wall worse than expected",
+      "kind": "fixed",
+      "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "steel-beam",
+      "category": "Extensions",
+      "label": "Steel beam required",
+      "kind": "fixed",
+      "amountCents": 140000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-concrete",
+      "category": "Extensions",
+      "label": "Extra concrete pour",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "damp-proof",
+      "category": "Extensions",
+      "label": "Damp proofing required",
+      "kind": "fixed",
+      "amountCents": 75000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "roof-tie",
+      "category": "Extensions",
+      "label": "Existing roof tie-in more complex",
+      "kind": "fixed",
+      "amountCents": 90000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "planning-compliance",
+      "category": "Extensions",
+      "label": "Planning condition compliance",
+      "kind": "fixed",
+      "amountCents": 50000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "attic-access",
+      "category": "Extensions",
+      "label": "Attic access worse than described",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-window",
+      "category": "Extensions",
+      "label": "Extra window opening required",
+      "kind": "fixed",
+      "amountCents": 65000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "engineer",
+      "category": "Extensions",
+      "label": "Structural engineer required",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "electrical-upgrade",
+      "category": "Extensions",
+      "label": "Electrical upgrade required",
+      "kind": "fixed",
+      "amountCents": 120000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "plumbing-reroute",
+      "category": "Extensions",
+      "label": "Plumbing reroute required",
+      "kind": "fixed",
+      "amountCents": 90000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "electrics",
+      "category": "Extensions",
+      "label": "Electrics",
+      "kind": "fixed",
+      "amountCents": 150000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "plumbing",
+      "category": "Extensions",
+      "label": "Plumbing",
+      "kind": "fixed",
+      "amountCents": 200000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "insulation",
+      "category": "Extensions",
+      "label": "Insulation",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "plaster",
+      "category": "Interior",
+      "label": "Plaster damage worse than visible",
+      "kind": "fixed",
+      "amountCents": 45000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "damp",
+      "category": "Interior",
+      "label": "Damp treatment required",
+      "kind": "fixed",
+      "amountCents": 65000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "mould",
+      "category": "Interior",
+      "label": "Mould remediation",
+      "kind": "fixed",
+      "amountCents": 40000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-tiles",
+      "category": "Interior",
+      "label": "Old tiles removal \u2014 extra layers",
+      "kind": "fixed",
+      "amountCents": 32000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "screed",
+      "category": "Interior",
+      "label": "Floor not level \u2014 screed needed",
+      "kind": "fixed",
+      "amountCents": 55000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "electrics-upgrade-int",
+      "category": "Interior",
+      "label": "Existing electrics need upgrading",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "pipework",
+      "category": "Interior",
+      "label": "Old pipework replacement",
+      "kind": "fixed",
+      "amountCents": 70000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "asbestos-tiles",
+      "category": "Interior",
+      "label": "Asbestos ceiling tiles",
+      "kind": "fixed",
+      "amountCents": 120000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-room",
+      "category": "Interior",
+      "label": "More rooms than quoted",
+      "kind": "fixed",
+      "amountCents": 48000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "high-ceilings",
+      "category": "Interior",
+      "label": "High ceilings \u2014 extra paint",
+      "kind": "fixed",
+      "amountCents": 28000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "bad-pipework",
+      "category": "Interior",
+      "label": "Bathroom pipework worse than expected",
+      "kind": "fixed",
+      "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "rotten-floors",
+      "category": "Interior",
+      "label": "Rotten floorboards found",
+      "kind": "fixed",
+      "amountCents": 48000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "fireplace",
+      "category": "Interior",
+      "label": "Fireplace removal required",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-skim",
+      "category": "Interior",
+      "label": "Extra skim coat required",
+      "kind": "fixed",
+      "amountCents": 28000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "uneven-ground",
+      "category": "Outdoor",
+      "label": "Ground levels uneven \u2014 extra preparation",
+      "kind": "fixed",
+      "amountCents": 45000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "tree-roots",
+      "category": "Outdoor",
+      "label": "Tree roots \u2014 removal and treatment",
+      "kind": "fixed",
+      "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "old-driveway",
+      "category": "Outdoor",
+      "label": "Existing driveway break-up and removal",
+      "kind": "fixed",
+      "amountCents": 55000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "poor-subbase",
+      "category": "Outdoor",
+      "label": "Poor sub-base \u2014 extra hardcore",
+      "kind": "fixed",
+      "amountCents": 48000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "drain-jetting",
+      "category": "Outdoor",
+      "label": "Drain inspection / jetting",
+      "kind": "fixed",
+      "amountCents": 32000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "garden-larger",
+      "category": "Outdoor",
+      "label": "Garden larger than described",
+      "kind": "fixed",
+      "amountCents": 50000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "boundary-wall",
+      "category": "Outdoor",
+      "label": "Boundary wall worse condition",
+      "kind": "fixed",
+      "amountCents": 75000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-fencing",
+      "category": "Outdoor",
+      "label": "Extra fencing panels",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "concrete-breaking",
+      "category": "Outdoor",
+      "label": "Concrete breaking required",
+      "kind": "fixed",
+      "amountCents": 40000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "clay",
+      "category": "Outdoor",
+      "label": "Soil disposal \u2014 heavy clay",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "old-patio",
+      "category": "Outdoor",
+      "label": "Existing patio removal",
+      "kind": "fixed",
+      "amountCents": 32000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "manhole",
+      "category": "Outdoor",
+      "label": "Manhole cover raising",
+      "kind": "fixed",
+      "amountCents": 28000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-tradesman",
+      "category": "Labour",
+      "label": "Extra tradesman day",
+      "kind": "fixed",
+      "amountCents": 40000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-labourer",
+      "category": "Labour",
+      "label": "Extra labourer day",
+      "kind": "fixed",
+      "amountCents": 25000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-2-trades",
+      "category": "Labour",
+      "label": "Extra 2 tradesman days",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-2-labour",
+      "category": "Labour",
+      "label": "Extra 2 labourer days",
+      "kind": "fixed",
+      "amountCents": 50000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "extra-crew",
+      "category": "Labour",
+      "label": "Full extra crew day (2 trades and 1 labour)",
+      "kind": "fixed",
+      "amountCents": 105000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "weekend",
+      "category": "Labour",
+      "label": "Weekend work surcharge",
+      "kind": "fixed",
+      "amountCents": 40000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "specialist",
+      "category": "Labour",
+      "label": "Specialist subcontractor required",
+      "kind": "fixed",
+      "amountCents": 80000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "electrician",
+      "category": "Labour",
+      "label": "Electrician call-out",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "plumber",
+      "category": "Labour",
+      "label": "Plumber call-out",
+      "kind": "fixed",
+      "amountCents": 32000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "engineer-fee",
+      "category": "Labour",
+      "label": "Engineer / surveyor fee",
+      "kind": "fixed",
+      "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-slate",
+      "phrases": [
+        "slate",
+        "slates"
+      ],
+      "addonId": "extra-slates",
+      "material": "Slates",
+      "sample": true
+    },
+    {
+      "id": "kw-lead",
+      "phrases": [
+        "lead flashing",
+        "flashing",
+        "leadwork"
+      ],
+      "addonId": "lead-flashing",
+      "material": "Lead",
+      "sample": true
+    },
+    {
+      "id": "kw-gutter",
+      "phrases": [
+        "gutter",
+        "gutters"
+      ],
+      "addonId": "gutter-damage",
+      "material": "Gutters",
+      "sample": true
+    },
+    {
+      "id": "kw-fascia",
+      "phrases": [
+        "fascia",
+        "soffit"
+      ],
+      "addonId": "fascia-rot",
+      "material": "Fascia and soffit",
+      "sample": true
+    },
+    {
+      "id": "kw-ridge",
+      "phrases": [
+        "ridge",
+        "ridging"
+      ],
+      "addonId": "ridge-tiles",
+      "material": "Ridge tiles",
+      "sample": true
+    },
+    {
+      "id": "kw-skip",
+      "phrases": [
+        "skip"
+      ],
+      "addonId": "skip-hire",
+      "material": "Skip",
+      "sample": true
+    },
+    {
+      "id": "kw-scaffold",
+      "phrases": [
+        "scaffold",
+        "scaffolding"
+      ],
+      "addonId": "scaffold-1",
+      "material": "Scaffold",
+      "sample": true
+    },
+    {
+      "id": "kw-asbestos",
+      "phrases": [
+        "asbestos"
+      ],
+      "addonId": "asbestos",
+      "material": "Asbestos",
+      "sample": true
+    },
+    {
+      "id": "kw-rafter",
+      "phrases": [
+        "rafter",
+        "rotten timber"
+      ],
+      "addonId": "rotten-rafters",
+      "material": "Rafters",
+      "sample": true
+    },
+    {
+      "id": "kw-batten",
+      "phrases": [
+        "batten",
+        "battens"
+      ],
+      "addonId": "battens",
+      "material": "Battens",
+      "sample": true
+    },
+    {
+      "id": "kw-felt",
+      "phrases": [
+        "felt"
+      ],
+      "addonId": "extra-felt",
+      "material": "Felt",
+      "sample": true
+    },
+    {
+      "id": "kw-valley",
+      "phrases": [
+        "valley"
+      ],
+      "addonId": "valley-lead",
+      "material": "Valley lead",
+      "sample": true
+    },
+    {
+      "id": "kw-chimney",
+      "phrases": [
+        "chimney"
+      ],
+      "addonId": "chimney-repoint",
+      "material": "Chimney",
+      "sample": true
+    },
+    {
+      "id": "kw-downpipe",
+      "phrases": [
+        "downpipe",
+        "down pipe"
+      ],
+      "addonId": "downpipe",
+      "material": "Downpipe",
+      "sample": true
+    },
+    {
+      "id": "kw-damp",
+      "phrases": [
+        "damp"
+      ],
+      "addonId": "damp",
+      "material": "Damp treatment",
+      "sample": true
+    },
+    {
+      "id": "kw-mould",
+      "phrases": [
+        "mould",
+        "mold"
+      ],
+      "addonId": "mould",
+      "material": "Mould treatment",
+      "sample": true
+    },
+    {
+      "id": "kw-insulation",
+      "phrases": [
+        "insulation",
+        "insulate"
+      ],
+      "addonId": "insulation",
+      "material": "Insulation",
+      "sample": true
+    },
+    {
+      "id": "kw-electric",
+      "phrases": [
+        "electric",
+        "electrics"
+      ],
+      "addonId": "electrics",
+      "material": "Electrics",
+      "sample": true
+    },
+    {
+      "id": "kw-plumb",
+      "phrases": [
+        "plumbing",
+        "plumber"
+      ],
+      "addonId": "plumbing",
+      "material": "Plumbing",
+      "sample": true
+    },
+    {
+      "id": "kw-screed",
+      "phrases": [
+        "screed"
+      ],
+      "addonId": "screed",
+      "material": "Screed",
+      "sample": true
+    },
+    {
+      "id": "kw-pipe",
+      "phrases": [
+        "pipework"
+      ],
+      "addonId": "pipework",
+      "material": "Pipework",
+      "sample": true
+    },
+    {
+      "id": "kw-drive",
+      "phrases": [
+        "driveway"
+      ],
+      "addonId": "old-driveway",
+      "material": "Driveway",
+      "sample": true
+    },
+    {
+      "id": "kw-patio",
+      "phrases": [
+        "patio",
+        "decking"
+      ],
+      "addonId": "old-patio",
+      "material": "Patio",
+      "sample": true
+    },
+    {
+      "id": "kw-fence",
+      "phrases": [
+        "fence",
+        "fencing"
+      ],
+      "addonId": "extra-fencing",
+      "material": "Fencing",
+      "sample": true
+    },
+    {
+      "id": "kw-plaster",
+      "phrases": [
+        "plaster",
+        "skim"
+      ],
+      "addonId": "plaster",
+      "material": "Plaster",
+      "sample": true
+    },
+    {
+      "id": "kw-tile",
+      "phrases": [
+        "tiles",
+        "tiling"
+      ],
+      "addonId": "extra-tiles",
+      "material": "Tiles",
+      "sample": true
+    }
+  ]
+}
