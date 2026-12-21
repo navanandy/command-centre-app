@@ -73,7 +73,7 @@ function logo(draft) {
   return h("div", null,
     field("wiz-logo", "Logo, PNG or JPG, up to 2 MB", h("input", { id: "wiz-logo", type: "file", accept: "image/png,image/jpeg", onChange: (event) => resizeImageFile(event.target.files?.[0]).then((logo) => { state.setupLogo = logo; refresh(); }).catch((error) => notify(error.message)) })),
     state.setupLogo?.dataUrl ? h("img", { src: state.setupLogo.dataUrl, alt: "Logo preview", class: "logo-preview" }) : null,
-    field("wiz-color", "Accent colour", h("input", { id: "wiz-color", type: "color", value: draft.accentColor || "#3d4c59", onInput: (event) => { draft.accentColor = event.target.value; } })),
+    field("wiz-color", "Accent colour", h("input", { id: "wiz-color", type: "color", value: draft.accentColor || "#0f766e", onInput: (event) => { draft.accentColor = event.target.value; } })),
     h("p", { class: "hint" }, "The colour is used on quotes and invoices."),
   );
 }

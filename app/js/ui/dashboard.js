@@ -41,14 +41,18 @@ export function renderDashboard(main) {
   );
   main.append(h("h1", { id: "page-title", tabindex: "-1" }, "Dashboard"), tiles);
 
-  main.append(section("Hot leads", hot.length ? hot.map(leadRow) : [h("p", { class: "muted" }, "No hot leads.")]));
-  main.append(section("Follow-up due", due.length ? due.map(leadRow) : [h("p", { class: "muted" }, "Nothing due today.")]));
+  main.append(h("div", { class: "dash-grid" },
+    section("Hot leads", hot.length ? hot.map(leadRow) : [h("p", { class: "muted" }, "No hot leads.")]),
+    section("Follow-up due", due.length ? due.map(leadRow) : [h("p", { class: "muted" }, "Nothing due today.")]),
+  ));
   const sourceRows = [...sources.entries()].sort((a, b) => b[1] - a[1]);
-  main.append(section("Source breakdown", sourceRows.length ? sourceRows.map(([id, count]) => h("p", { class: "split" }, h("span", null, sourceLabel(id)), h("strong", null, String(count)))) : [h("p", { class: "muted" }, "No leads yet.")]));
-  main.append(section("Overdue invoices", overdue.length ? overdue.map((doc) => h("p", { class: "split" },
-    h("span", null, `${doc.number || "Invoice"} · ${doc.customer?.name || "Customer"}`),
-    h("strong", null, formatMoney(balanceCents(doc), moneyOpts())),
-  )) : [h("p", { class: "muted" }, "No overdue invoices.")]));
+  main.append(h("div", { class: "dash-grid" },
+    section("Source breakdown", sourceRows.length ? sourceRows.map(([id, count]) => h("p", { class: "split" }, h("span", null, sourceLabel(id)), h("strong", null, String(count)))) : [h("p", { class: "muted" }, "No leads yet.")]),
+    section("Overdue invoices", overdue.length ? overdue.map((doc) => h("p", { class: "split" },
+      h("span", null, `${doc.number || "Invoice"} · ${doc.customer?.name || "Customer"}`),
+      h("strong", null, formatMoney(balanceCents(doc), moneyOpts())),
+    )) : [h("p", { class: "muted" }, "No overdue invoices.")]),
+  ));
   main.append(h("p", { class: "muted" }, `This year: quoted ${formatMoney(year.quotedCents, moneyOpts())}, invoiced ${formatMoney(year.invoicedCents, moneyOpts())}, paid ${formatMoney(year.paidCents, moneyOpts())}.`));
   if (!leads.length) main.append(empty("No leads yet", "Add a lead, or price a job and send it to a quote."));
 }

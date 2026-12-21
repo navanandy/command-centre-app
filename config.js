@@ -7,6 +7,6 @@ export const APP_CONFIG = Object.freeze({
   priceText: "€[PRICE]",
   updatesNote: "includes 12 months of updates",
   publicKey: "vEPlPfSUgP69KtIZVBC2j6RAG1S4h8w3xc9NqBRqB0Y=",
-  version: "1.0.0",
-  releaseDate: "2026-12-09",
+  version: "1.1.0",
+  releaseDate: "2026-12-21",
 });

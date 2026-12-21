@@ -42,7 +42,7 @@ function businessForm(settings) {
     bind("set-bic", "bic"),
     field("set-bank-toggle", "Show bank details on invoices", h("input", { id: "set-bank-toggle", type: "checkbox", disabled: state.demo, checked: draft.bankOnInvoices, onChange: (event) => { draft.bankOnInvoices = event.target.checked; } })),
     field("set-symbol", "Currency symbol", h("input", { id: "set-symbol", value: draft.currencySymbol || "€", disabled: state.demo, onInput: (event) => { draft.currencySymbol = event.target.value; } })),
-    field("set-color", "Accent colour", h("input", { id: "set-color", type: "color", value: draft.accentColor || "#3d4c59", disabled: state.demo, onInput: (event) => { draft.accentColor = event.target.value; } })),
+    field("set-color", "Accent colour", h("input", { id: "set-color", type: "color", value: draft.accentColor || "#0f766e", disabled: state.demo, onInput: (event) => { draft.accentColor = event.target.value; } })),
     field("set-logo", "Logo PNG or JPG, up to 2 MB", h("input", { id: "set-logo", type: "file", accept: "image/png,image/jpeg", disabled: state.demo, onChange: (event) => resizeImageFile(event.target.files?.[0]).then((logo) => saveLogo(logo)).catch((error) => notify(error.message)) })),
     state.logo?.dataUrl ? h("img", { src: state.logo.dataUrl, alt: "Current logo", class: "logo-preview" }) : null,
     h("button", { type: "submit", class: "primary", disabled: state.demo }, "Save business details"),

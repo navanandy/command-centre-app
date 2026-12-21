@@ -51,7 +51,7 @@ export function defaultSettings() {
     iban: "",
     bic: "",
     bankOnInvoices: false,
-    accentColor: "#3d4c59",
+    accentColor: "#0f766e",
     currency: "EUR",
     currencySymbol: "€",
     vatRegistered: false,

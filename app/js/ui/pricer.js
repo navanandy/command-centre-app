@@ -3,23 +3,65 @@ import { evaluatePricer } from "../pricer-model.js";
 import { beginDocument, emit, navigate, newDocument, state } from "../store.js";
 import { button, field, h } from "../dom.js";
 
+const SIZE_OPTIONS = [
+  ["small", "1-2 bed / apartment / bungalow"],
+  ["medium", "3 bed semi-detached"],
+  ["large", "4+ bed / detached / period house"],
+  ["small-garden", "Garden room / shed / garage"],
+  ["small-commercial", "Small commercial / office"],
+  ["large-commercial", "Large commercial / industrial"],
+  ["medium-agri", "Agricultural building"],
+  ["small-granny", "Granny flat / studio"],
+  ["custom", "Other — enter m²"],
+];
+
 export function renderPricer(main) {
   const book = state.pricebook;
   const pricer = state.pricer;
+  if (pricer.jobQuery == null) pricer.jobQuery = "";
+  if (pricer.jobGroup == null) pricer.jobGroup = "all";
   const result = evaluatePricer(book, pricer);
   const moneyOpts = { symbol: state.settings?.currencySymbol, currency: state.settings?.currency };
   main.append(h("h1", { id: "page-title", tabindex: "-1" }, "Pricer"));
   if ((book.jobs || []).some((job) => job.sample) && !state.settings?.pricebookReviewed) {
     main.append(h("p", { class: "banner", role: "status" }, "These are sample prices. Edit them to your own."));
   }
+
   const groups = [];
   for (const job of book.jobs || []) if (!groups.includes(job.group)) groups.push(job.group);
-  main.append(field("pricer-job", "Job type", h("select", {
-    id: "pricer-job",
-    value: pricer.jobId,
-    onChange: (event) => { pricer.jobId = event.target.value; emit(); },
-  }, h("option", { value: "" }, "Select a job"), groups.map((group) => h("optgroup", { label: group },
-    book.jobs.filter((job) => job.group === group).map((job) => h("option", { value: job.id, selected: job.id === pricer.jobId }, job.label)))))));
+  main.append(h("section", { class: "card" },
+    h("h2", null, "Pick the work"),
+    field("pricer-job-search", "Search jobs", h("input", {
+      id: "pricer-job-search",
+      type: "search",
+      value: pricer.jobQuery,
+      placeholder: "Roof, bathroom, driveway…",
+      onInput: (event) => { pricer.jobQuery = event.target.value; emit(); },
+    })),
+    h("div", { class: "filters", role: "toolbar", "aria-label": "Trade categories" },
+      button("All trades", {
+        class: pricer.jobGroup === "all" ? "chip is-on" : "chip",
+        onClick: () => { pricer.jobGroup = "all"; emit(); },
+      }),
+      ...groups.map((group) => button(group, {
+        class: pricer.jobGroup === group ? "chip is-on" : "chip",
+        onClick: () => { pricer.jobGroup = group; emit(); },
+      })),
+    ),
+    field("pricer-job", "Job type", h("select", {
+      id: "pricer-job",
+      value: pricer.jobId,
+      onChange: (event) => { selectJob(event.target.value); },
+    }, h("option", { value: "" }, "Select a job"), groups.map((group) => h("optgroup", { label: group },
+      book.jobs.filter((job) => job.group === group).map((job) => h("option", { value: job.id, selected: job.id === pricer.jobId }, job.label)))))),
+    pricer.jobGroup === "all" && !String(pricer.jobQuery || "").trim()
+      ? h("p", { class: "hint" }, "Choose a trade, or search, to see the matching jobs.")
+      : h("div", { class: "job-pick" }, visibleJobs(book, pricer).map((job) => h("button", {
+        type: "button",
+        class: job.id === pricer.jobId ? "job-card is-on" : "job-card",
+        onClick: () => selectJob(job.id),
+      }, h("span", null, job.label), h("small", null, job.group)))),
+  ));
 
   if (result.job?.calculator === "slate") main.append(calcBox("Slate calculator", [
     num("slate-count", "Number of slates", pricer.slateCount, (value) => { pricer.slateCount = value; }),
@@ -43,11 +85,11 @@ export function renderPricer(main) {
     num("crew", "Number of crew", pricer.crew, (value) => { pricer.crew = value; }),
   ], [], result.priced.baseCents));
   if (result.job && !result.job.calculator) {
-    main.append(field("pricer-size", "Size", h("select", {
+    main.append(field("pricer-size", "Property / job size", h("select", {
       id: "pricer-size",
-      value: pricer.size,
-      onChange: (event) => { pricer.size = event.target.value; emit(); },
-    }, [["small", "Small"], ["medium", "Medium"], ["large", "Large"], ["custom", "Custom area"]].map(([value, label]) => h("option", { value, selected: pricer.size === value }, label)))));
+      value: sizeValue(pricer.size),
+      onChange: (event) => { pricer.size = bandFromSize(event.target.value); pricer.sizeChoice = event.target.value; emit(); },
+    }, SIZE_OPTIONS.map(([value, label]) => h("option", { value, selected: sizeValue(pricer.sizeChoice || pricer.size) === value }, label)))));
     if (pricer.size === "custom") main.append(num("custom-sqm", "Floor area (m²)", pricer.customSqm, (value) => { pricer.customSqm = value; }));
     main.append(h("p", { class: "hint" }, result.note));
   }
@@ -122,14 +164,43 @@ export function renderPricer(main) {
 
   const error = eurosToCents(pricer.customEuros);
   main.append(h("section", { class: "total-bar", "aria-live": "polite" },
-    h("p", null, `Base ${formatMoney(result.priced.baseCents, moneyOpts)}`),
-    h("p", null, `Add-ons ${formatMoney(result.priced.fixedCents + result.priced.percentCents, moneyOpts)}`),
-    h("p", null, `Site extras ${formatMoney(result.priced.siteCents, moneyOpts)}`),
     h("p", { class: "grand" }, `Total ${formatMoney(result.priced.totalCents, moneyOpts)}`),
-    h("p", { class: "hint" }, `Guide spread ${formatMoney(Math.round(result.priced.totalCents * 0.92), moneyOpts)} to ${formatMoney(Math.round(result.priced.totalCents * 1.08), moneyOpts)}. A spread for discussion, not a promise.`),
+    h("p", { class: "hint" }, `Base ${formatMoney(result.priced.baseCents, moneyOpts)} · Add-ons ${formatMoney(result.priced.fixedCents + result.priced.percentCents, moneyOpts)}`),
     error.ok ? null : h("p", { class: "error", role: "alert" }, error.error),
     button("Send to quote", { class: "primary", onClick: () => send(result) }),
   ));
+}
+
+function visibleJobs(book, pricer) {
+  const query = String(pricer.jobQuery || "").trim().toLowerCase();
+  return (book.jobs || []).filter((job) => {
+    if (pricer.jobGroup && pricer.jobGroup !== "all" && job.group !== pricer.jobGroup) return false;
+    if (!query) return true;
+    return `${job.label} ${job.group}`.toLowerCase().includes(query);
+  });
+}
+
+function selectJob(id) {
+  const pricer = state.pricer;
+  pricer.jobId = id;
+  if (id === "garden-block-sqm" || id === "garden-sqm") pricer.gardenType = pricer.gardenType || "block";
+  if (id === "garden-block-sqm") pricer.gardenType = "block";
+  if (id === "garden-timber-sqm") pricer.gardenType = "timber";
+  if (id === "garden-steel-sqm") pricer.gardenType = "steel";
+  emit();
+}
+
+function sizeValue(size) {
+  if (!size) return "medium";
+  if (SIZE_OPTIONS.some(([value]) => value === size)) return size;
+  return size;
+}
+
+function bandFromSize(value) {
+  if (value === "custom") return "custom";
+  if (value.startsWith("large")) return "large";
+  if (value.startsWith("small")) return "small";
+  return "medium";
 }
 
 function num(id, label, value, set) {

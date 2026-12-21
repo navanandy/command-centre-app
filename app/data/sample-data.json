@@ -242,31 +242,31 @@
   "templates": [
     {
       "id": "tpl-first",
-      "title": "First response",
-      "category": "first",
-      "text": "Hi [Name],\n\nThanks for the message about the [Job] in [Area].\n\nFrom what you described, a guide price is [Price]. That can move once the job is seen on site.\n\nI can call out for a look, free of charge, if that is useful.\n\n[Your name]",
+      "title": "Facebook group — first response",
+      "category": "facebook",
+      "text": "Hi [Name],\n\nSaw your post. I cover [Area] and can price the [Job].\n\nFrom what you described, a guide price is [Price], depending on access and condition.\n\nHappy to call out for a free look if that suits. Message me here.\n\n[Your name]",
       "sample": true,
       "updatedAt": null
     },
     {
       "id": "tpl-marketplace",
-      "title": "Marketplace enquiry",
-      "category": "first",
+      "title": "Facebook Marketplace — enquiry reply",
+      "category": "marketplace",
       "text": "Hi [Name],\n\nI saw your listing about the [Job]. I cover [Area].\n\nA guide price is [Price] for the work described. I can usually fit a visit in this week.\n\nMessage me here if you would like a time.\n\n[Your name]",
       "sample": true,
       "updatedAt": null
     },
     {
       "id": "tpl-classified",
-      "title": "Classified listing reply",
-      "category": "first",
+      "title": "DoneDeal — professional response",
+      "category": "donedeal",
       "text": "Hello,\n\nI am replying about your classified listing for [Job] in [Area].\n\nA guide price for the work described is [Price]. I can visit to confirm the figure. The visit is free.\n\n[Your name]",
       "sample": true,
       "updatedAt": null
     },
     {
       "id": "tpl-opportunity",
-      "title": "Opportunity note",
+      "title": "Planning permission — first note",
       "category": "first",
       "text": "Good morning [Name],\n\nI saw that work may be planned at [Address] ([Reference]).\n\nI price [Job] for customers in [Area]. If you would like a quote when you are ready, reply to this message.\n\n[Your name]",
       "sample": true,
@@ -306,8 +306,8 @@
     },
     {
       "id": "tpl-social",
-      "title": "Social message",
-      "category": "first",
+      "title": "Instagram / TikTok message",
+      "category": "facebook",
       "text": "Hello,\n\nI saw your post about [Job] in [Area]. I can give a guide price from a few details, or call out for a look.\n\n[Your name]",
       "sample": true,
       "updatedAt": null

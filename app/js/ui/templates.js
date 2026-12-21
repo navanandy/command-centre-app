@@ -2,7 +2,7 @@ import { button, copyText, field, h } from "../dom.js";
 import { notify, saveTemplate, deleteTemplate, state, guardWrite } from "../store.js";
 import { uid } from "../money.js";
 
-const FILTERS = [["all", "All"], ["first", "First response"], ["follow-up", "Follow-up"], ["won", "Won"], ["review", "Review"], ["promo", "Seasonal"], ["payment", "Payment"]];
+const FILTERS = [["all", "All"], ["facebook", "Facebook"], ["marketplace", "Marketplace"], ["donedeal", "DoneDeal"], ["first", "First response"], ["follow-up", "Follow-up"], ["won", "Won"], ["review", "Review"], ["promo", "Seasonal"], ["payment", "Payment"]];
 
 export function renderTemplates(main) {
   main.append(h("div", { class: "page-head" },
