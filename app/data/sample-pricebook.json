@@ -91,7 +91,7 @@
     {
       "id": "flat-roof-torch",
       "group": "Flat roofing",
-      "label": "Flat roof \u2014 torch-on felt",
+      "label": "Flat roof — torch-on felt",
       "smallCents": 180000,
       "mediumCents": 320000,
       "largeCents": 550000,
@@ -102,7 +102,7 @@
     {
       "id": "flat-roof-epdm",
       "group": "Flat roofing",
-      "label": "Flat roof \u2014 EPDM rubber",
+      "label": "Flat roof — EPDM rubber",
       "smallCents": 220000,
       "mediumCents": 400000,
       "largeCents": 700000,
@@ -113,7 +113,7 @@
     {
       "id": "gutters-clean",
       "group": "Gutters, fascia and soffit",
-      "label": "Gutters \u2014 clean and repair",
+      "label": "Gutters — clean and repair",
       "smallCents": 16000,
       "mediumCents": 24000,
       "largeCents": 38000,
@@ -124,7 +124,7 @@
     {
       "id": "gutters-replace",
       "group": "Gutters, fascia and soffit",
-      "label": "Gutters \u2014 full replace (uPVC)",
+      "label": "Gutters — full replace (uPVC)",
       "smallCents": 90000,
       "mediumCents": 150000,
       "largeCents": 260000,
@@ -212,106 +212,106 @@
     {
       "id": "garden-block-sm",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 block (small, about 12 m\u00b2)",
+      "label": "Garden building — block (small, about 12 m²)",
       "smallCents": 850000,
       "mediumCents": 850000,
       "largeCents": 850000,
-      "unitNote": "guide price, about 12 m\u00b2",
+      "unitNote": "guide price, about 12 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-block-med",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 block (medium, about 25 m\u00b2)",
+      "label": "Garden building — block (medium, about 25 m²)",
       "smallCents": 1650000,
       "mediumCents": 1650000,
       "largeCents": 1650000,
-      "unitNote": "guide price, about 25 m\u00b2",
+      "unitNote": "guide price, about 25 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-block-lg",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 block (large, about 40 m\u00b2)",
+      "label": "Garden building — block (large, about 40 m²)",
       "smallCents": 2600000,
       "mediumCents": 2600000,
       "largeCents": 2600000,
-      "unitNote": "guide price, about 40 m\u00b2",
+      "unitNote": "guide price, about 40 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-timber-sm",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 timber frame (small, about 12 m\u00b2)",
+      "label": "Garden building — timber frame (small, about 12 m²)",
       "smallCents": 550000,
       "mediumCents": 550000,
       "largeCents": 550000,
-      "unitNote": "guide price, about 12 m\u00b2",
+      "unitNote": "guide price, about 12 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-timber-med",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 timber frame (medium, about 25 m\u00b2)",
+      "label": "Garden building — timber frame (medium, about 25 m²)",
       "smallCents": 1050000,
       "mediumCents": 1050000,
       "largeCents": 1050000,
-      "unitNote": "guide price, about 25 m\u00b2",
+      "unitNote": "guide price, about 25 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-timber-lg",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 timber frame (large, about 40 m\u00b2)",
+      "label": "Garden building — timber frame (large, about 40 m²)",
       "smallCents": 1600000,
       "mediumCents": 1600000,
       "largeCents": 1600000,
-      "unitNote": "guide price, about 40 m\u00b2",
+      "unitNote": "guide price, about 40 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-steel-sm",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 steel frame (small, about 12 m\u00b2)",
+      "label": "Garden building — steel frame (small, about 12 m²)",
       "smallCents": 650000,
       "mediumCents": 650000,
       "largeCents": 650000,
-      "unitNote": "sample steel-frame guide, about 12 m\u00b2",
+      "unitNote": "sample steel-frame guide, about 12 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-steel-med",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 steel frame (medium, about 25 m\u00b2)",
+      "label": "Garden building — steel frame (medium, about 25 m²)",
       "smallCents": 1350000,
       "mediumCents": 1350000,
       "largeCents": 1350000,
-      "unitNote": "sample steel-frame guide, about 25 m\u00b2",
+      "unitNote": "sample steel-frame guide, about 25 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "garden-steel-lg",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 steel frame (large, about 40 m\u00b2)",
+      "label": "Garden building — steel frame (large, about 40 m²)",
       "smallCents": 2160000,
       "mediumCents": 2160000,
       "largeCents": 2160000,
-      "unitNote": "sample steel-frame guide, about 40 m\u00b2",
+      "unitNote": "sample steel-frame guide, about 40 m²",
       "sample": true,
       "calculator": null
     },
     {
       "id": "blockwork-found",
       "group": "Blockwork",
-      "label": "Blockwork \u2014 foundations / footings",
+      "label": "Blockwork — foundations / footings",
       "smallCents": 280000,
       "mediumCents": 550000,
       "largeCents": 950000,
@@ -322,7 +322,7 @@
     {
       "id": "blockwork-walls",
       "group": "Blockwork",
-      "label": "Blockwork \u2014 external cavity walls",
+      "label": "Blockwork — external cavity walls",
       "smallCents": 350000,
       "mediumCents": 700000,
       "largeCents": 1400000,
@@ -333,7 +333,7 @@
     {
       "id": "blockwork-internal",
       "group": "Blockwork",
-      "label": "Blockwork \u2014 internal partition walls",
+      "label": "Blockwork — internal partition walls",
       "smallCents": 180000,
       "mediumCents": 350000,
       "largeCents": 650000,
@@ -344,7 +344,7 @@
     {
       "id": "blockwork-garden",
       "group": "Blockwork",
-      "label": "Blockwork \u2014 garden / boundary walls",
+      "label": "Blockwork — garden / boundary walls",
       "smallCents": 120000,
       "mediumCents": 280000,
       "largeCents": 500000,
@@ -354,8 +354,8 @@
     },
     {
       "id": "driveway-tarmac",
-      "group": "Driveways",
-      "label": "Driveway \u2014 tarmac",
+      "group": "Driveways and outdoor",
+      "label": "Driveway — tarmac",
       "smallCents": 320000,
       "mediumCents": 550000,
       "largeCents": 900000,
@@ -365,8 +365,8 @@
     },
     {
       "id": "driveway-block",
-      "group": "Driveways",
-      "label": "Driveway \u2014 block paving",
+      "group": "Driveways and outdoor",
+      "label": "Driveway — block paving",
       "smallCents": 500000,
       "mediumCents": 900000,
       "largeCents": 1500000,
@@ -376,8 +376,8 @@
     },
     {
       "id": "driveway-resin",
-      "group": "Driveways",
-      "label": "Driveway \u2014 resin bound",
+      "group": "Driveways and outdoor",
+      "label": "Driveway — resin bound",
       "smallCents": 450000,
       "mediumCents": 750000,
       "largeCents": 1300000,
@@ -387,8 +387,8 @@
     },
     {
       "id": "patio-paving",
-      "group": "Patios",
-      "label": "Patio \u2014 natural stone / paving",
+      "group": "Driveways and outdoor",
+      "label": "Patio — natural stone / paving",
       "smallCents": 250000,
       "mediumCents": 500000,
       "largeCents": 900000,
@@ -398,8 +398,8 @@
     },
     {
       "id": "patio-decking",
-      "group": "Patios",
-      "label": "Patio \u2014 timber decking",
+      "group": "Driveways and outdoor",
+      "label": "Patio — timber decking",
       "smallCents": 200000,
       "mediumCents": 400000,
       "largeCents": 700000,
@@ -410,7 +410,7 @@
     {
       "id": "fencing-timber",
       "group": "Fencing",
-      "label": "Fencing \u2014 timber panel",
+      "label": "Fencing — timber panel",
       "smallCents": 90000,
       "mediumCents": 180000,
       "largeCents": 350000,
@@ -421,7 +421,7 @@
     {
       "id": "fencing-block",
       "group": "Fencing",
-      "label": "Fencing \u2014 block or brick pillars",
+      "label": "Fencing — block or brick pillars",
       "smallCents": 220000,
       "mediumCents": 450000,
       "largeCents": 800000,
@@ -431,7 +431,7 @@
     },
     {
       "id": "garden-clearance",
-      "group": "Landscaping",
+      "group": "Driveways and outdoor",
       "label": "Garden clearance",
       "smallCents": 30000,
       "mediumCents": 50000,
@@ -442,7 +442,7 @@
     },
     {
       "id": "landscaping",
-      "group": "Landscaping",
+      "group": "Driveways and outdoor",
       "label": "Landscaping (full)",
       "smallCents": 350000,
       "mediumCents": 750000,
@@ -453,8 +453,8 @@
     },
     {
       "id": "painting-interior",
-      "group": "Interior",
-      "label": "Interior painting \u2014 full house",
+      "group": "Painting and decorating",
+      "label": "Interior painting — full house",
       "smallCents": 320000,
       "mediumCents": 550000,
       "largeCents": 900000,
@@ -464,8 +464,8 @@
     },
     {
       "id": "painting-room",
-      "group": "Interior",
-      "label": "Interior painting \u2014 per room",
+      "group": "Painting and decorating",
+      "label": "Interior painting — per room",
       "smallCents": 38000,
       "mediumCents": 48000,
       "largeCents": 65000,
@@ -475,7 +475,7 @@
     },
     {
       "id": "bathroom",
-      "group": "Interior",
+      "group": "Bathrooms and kitchens",
       "label": "Bathroom renovation",
       "smallCents": 750000,
       "mediumCents": 1400000,
@@ -486,7 +486,7 @@
     },
     {
       "id": "ensuite",
-      "group": "Interior",
+      "group": "Bathrooms and kitchens",
       "label": "Ensuite / wet room",
       "smallCents": 550000,
       "mediumCents": 950000,
@@ -497,7 +497,7 @@
     },
     {
       "id": "kitchen",
-      "group": "Interior",
+      "group": "Bathrooms and kitchens",
       "label": "Kitchen renovation",
       "smallCents": 900000,
       "mediumCents": 1800000,
@@ -508,8 +508,8 @@
     },
     {
       "id": "flooring-laminate",
-      "group": "Interior",
-      "label": "Flooring \u2014 laminate / LVT",
+      "group": "Flooring",
+      "label": "Flooring — laminate / LVT",
       "smallCents": 220000,
       "mediumCents": 400000,
       "largeCents": 700000,
@@ -519,8 +519,8 @@
     },
     {
       "id": "flooring-tile",
-      "group": "Interior",
-      "label": "Flooring \u2014 tile",
+      "group": "Flooring",
+      "label": "Flooring — tile",
       "smallCents": 280000,
       "mediumCents": 550000,
       "largeCents": 950000,
@@ -541,8 +541,8 @@
     },
     {
       "id": "plastering-full",
-      "group": "Plastering",
-      "label": "Plastering \u2014 full house skim",
+      "group": "Plastering and rendering",
+      "label": "Plastering — full house skim",
       "smallCents": 350000,
       "mediumCents": 600000,
       "largeCents": 1000000,
@@ -552,8 +552,8 @@
     },
     {
       "id": "plastering-room",
-      "group": "Plastering",
-      "label": "Plastering \u2014 per room",
+      "group": "Plastering and rendering",
+      "label": "Plastering — per room",
       "smallCents": 45000,
       "mediumCents": 60000,
       "largeCents": 90000,
@@ -575,7 +575,7 @@
     {
       "id": "insulation-wall",
       "group": "Insulation",
-      "label": "Insulation \u2014 wall cavity / board",
+      "label": "Insulation — wall cavity / board",
       "smallCents": 280000,
       "mediumCents": 500000,
       "largeCents": 850000,
@@ -586,7 +586,7 @@
     {
       "id": "insulation-attic",
       "group": "Insulation",
-      "label": "Insulation \u2014 attic / roof",
+      "label": "Insulation — attic / roof",
       "smallCents": 90000,
       "mediumCents": 150000,
       "largeCents": 250000,
@@ -640,7 +640,7 @@
     },
     {
       "id": "painting-exterior",
-      "group": "Exterior",
+      "group": "Painting and decorating",
       "label": "Exterior painting",
       "smallCents": 350000,
       "mediumCents": 600000,
@@ -651,7 +651,7 @@
     },
     {
       "id": "render-exterior",
-      "group": "Exterior",
+      "group": "Plastering and rendering",
       "label": "External render / pebbledash",
       "smallCents": 450000,
       "mediumCents": 800000,
@@ -662,7 +662,7 @@
     },
     {
       "id": "power-wash",
-      "group": "Exterior",
+      "group": "Maintenance and handyman",
       "label": "Power washing",
       "smallCents": 18000,
       "mediumCents": 30000,
@@ -673,7 +673,7 @@
     },
     {
       "id": "window-clean",
-      "group": "Exterior",
+      "group": "Maintenance and handyman",
       "label": "Window cleaning (one-off)",
       "smallCents": 8000,
       "mediumCents": 13000,
@@ -684,7 +684,7 @@
     },
     {
       "id": "handyman",
-      "group": "Labour",
+      "group": "Maintenance and handyman",
       "label": "Handyman / odd jobs",
       "smallCents": 40000,
       "mediumCents": 40000,
@@ -728,7 +728,7 @@
     },
     {
       "id": "skip-hire",
-      "group": "Skips and scaffolding",
+      "group": "Maintenance and handyman",
       "label": "Skip hire (standard, 7 days)",
       "smallCents": 28000,
       "mediumCents": 38000,
@@ -739,7 +739,7 @@
     },
     {
       "id": "scaffolding",
-      "group": "Skips and scaffolding",
+      "group": "Maintenance and handyman",
       "label": "Scaffolding",
       "smallCents": 80000,
       "mediumCents": 140000,
@@ -751,7 +751,7 @@
     {
       "id": "roof-slates",
       "group": "Pitched roofing",
-      "label": "Roof \u2014 price by slate count",
+      "label": "Roof — price by slate count",
       "smallCents": null,
       "mediumCents": null,
       "largeCents": null,
@@ -762,7 +762,7 @@
     {
       "id": "flat-roof-sqm",
       "group": "Flat roofing",
-      "label": "Flat roof \u2014 price by square metre",
+      "label": "Flat roof — price by square metre",
       "smallCents": null,
       "mediumCents": null,
       "largeCents": null,
@@ -773,7 +773,40 @@
     {
       "id": "garden-sqm",
       "group": "Garden buildings",
-      "label": "Garden building \u2014 price by square metre",
+      "label": "Garden building — price by square metre",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "garden"
+    },
+    {
+      "id": "garden-block-sqm",
+      "group": "Garden buildings",
+      "label": "Garden building — block (custom m²)",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "garden"
+    },
+    {
+      "id": "garden-timber-sqm",
+      "group": "Garden buildings",
+      "label": "Garden building — timber frame (custom m²)",
+      "smallCents": null,
+      "mediumCents": null,
+      "largeCents": null,
+      "unitNote": "calculator",
+      "sample": true,
+      "calculator": "garden"
+    },
+    {
+      "id": "garden-steel-sqm",
+      "group": "Garden buildings",
+      "label": "Garden building — steel frame (custom m²)",
       "smallCents": null,
       "mediumCents": null,
       "largeCents": null,
@@ -784,13 +817,464 @@
     {
       "id": "day-rate",
       "group": "Labour",
-      "label": "Day rate \u2014 tradesman and labourer",
+      "label": "Day rate — tradesman and labourer",
       "smallCents": null,
       "mediumCents": null,
       "largeCents": null,
       "unitNote": "calculator",
       "sample": true,
       "calculator": "day"
+    },
+    {
+      "id": "roof-tile-replace",
+      "group": "Pitched roofing",
+      "label": "Roof replacement (pitched, concrete or clay tile)",
+      "smallCents": 850000,
+      "mediumCents": 1450000,
+      "largeCents": 2300000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "roof-tile-repair",
+      "group": "Pitched roofing",
+      "label": "Roof tile repair / slipped tiles",
+      "smallCents": 28000,
+      "mediumCents": 55000,
+      "largeCents": 95000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "roof-moss",
+      "group": "Pitched roofing",
+      "label": "Roof moss clean and treatment",
+      "smallCents": 35000,
+      "mediumCents": 65000,
+      "largeCents": 110000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "chimney-lead",
+      "group": "Pitched roofing",
+      "label": "Chimney lead flashings and soakers",
+      "smallCents": 45000,
+      "mediumCents": 80000,
+      "largeCents": 140000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "chimney-cowl",
+      "group": "Pitched roofing",
+      "label": "Chimney cowl / pot replacement",
+      "smallCents": 18000,
+      "mediumCents": 28000,
+      "largeCents": 42000,
+      "unitNote": "per chimney",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "fascia-only",
+      "group": "Gutters, fascia and soffit",
+      "label": "Fascia replacement",
+      "smallCents": 90000,
+      "mediumCents": 160000,
+      "largeCents": 260000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "soffit-only",
+      "group": "Gutters, fascia and soffit",
+      "label": "Soffit replacement",
+      "smallCents": 70000,
+      "mediumCents": 120000,
+      "largeCents": 200000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "gutter-repair",
+      "group": "Gutters, fascia and soffit",
+      "label": "Gutter joint / bracket repair",
+      "smallCents": 12000,
+      "mediumCents": 22000,
+      "largeCents": 38000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "renovation-full",
+      "group": "Renovations",
+      "label": "Full house renovation",
+      "smallCents": 4500000,
+      "mediumCents": 8500000,
+      "largeCents": 14000000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "renovation-room",
+      "group": "Renovations",
+      "label": "Single room renovation",
+      "smallCents": 450000,
+      "mediumCents": 850000,
+      "largeCents": 1400000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "carpentry-first",
+      "group": "Carpentry",
+      "label": "First-fix carpentry",
+      "smallCents": 180000,
+      "mediumCents": 350000,
+      "largeCents": 650000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "carpentry-second",
+      "group": "Carpentry",
+      "label": "Second-fix carpentry",
+      "smallCents": 140000,
+      "mediumCents": 280000,
+      "largeCents": 520000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "skirting",
+      "group": "Carpentry",
+      "label": "Skirting and architrave",
+      "smallCents": 45000,
+      "mediumCents": 90000,
+      "largeCents": 160000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "stairs-repair",
+      "group": "Carpentry",
+      "label": "Stair repair / replacement",
+      "smallCents": 180000,
+      "mediumCents": 350000,
+      "largeCents": 650000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "wardrobes",
+      "group": "Carpentry",
+      "label": "Fitted wardrobes",
+      "smallCents": 180000,
+      "mediumCents": 320000,
+      "largeCents": 550000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "doors-hang",
+      "group": "Carpentry",
+      "label": "Hang internal doors",
+      "smallCents": 18000,
+      "mediumCents": 28000,
+      "largeCents": 42000,
+      "unitNote": "per door",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "plumbing-callout",
+      "group": "Plumbing",
+      "label": "Plumbing call-out and leak repair",
+      "smallCents": 12000,
+      "mediumCents": 22000,
+      "largeCents": 38000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "plumbing-bathroom",
+      "group": "Plumbing",
+      "label": "Bathroom plumbing first and second fix",
+      "smallCents": 180000,
+      "mediumCents": 320000,
+      "largeCents": 550000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "cylinder",
+      "group": "Plumbing",
+      "label": "Hot water cylinder replacement",
+      "smallCents": 140000,
+      "mediumCents": 190000,
+      "largeCents": 280000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "radiators",
+      "group": "Plumbing",
+      "label": "Radiator replacement",
+      "smallCents": 28000,
+      "mediumCents": 45000,
+      "largeCents": 75000,
+      "unitNote": "per radiator",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "outside-tap",
+      "group": "Plumbing",
+      "label": "Outside tap and supply",
+      "smallCents": 18000,
+      "mediumCents": 28000,
+      "largeCents": 42000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "electrical-callout",
+      "group": "Electrical",
+      "label": "Electrical call-out and fault find",
+      "smallCents": 14000,
+      "mediumCents": 24000,
+      "largeCents": 40000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "consumer-unit",
+      "group": "Electrical",
+      "label": "Consumer unit / fuse board upgrade",
+      "smallCents": 90000,
+      "mediumCents": 140000,
+      "largeCents": 220000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "sockets",
+      "group": "Electrical",
+      "label": "Extra sockets and switches",
+      "smallCents": 18000,
+      "mediumCents": 35000,
+      "largeCents": 65000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "lighting",
+      "group": "Electrical",
+      "label": "Lighting upgrade",
+      "smallCents": 35000,
+      "mediumCents": 75000,
+      "largeCents": 140000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "smoke-alarms",
+      "group": "Electrical",
+      "label": "Smoke and heat alarms",
+      "smallCents": 22000,
+      "mediumCents": 38000,
+      "largeCents": 65000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "outdoor-electrics",
+      "group": "Electrical",
+      "label": "Outdoor electrics",
+      "smallCents": 35000,
+      "mediumCents": 65000,
+      "largeCents": 110000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "rewire-partial",
+      "group": "Electrical",
+      "label": "Partial rewire",
+      "smallCents": 180000,
+      "mediumCents": 350000,
+      "largeCents": 650000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "groundworks",
+      "group": "Groundworks",
+      "label": "Groundworks and excavation",
+      "smallCents": 180000,
+      "mediumCents": 350000,
+      "largeCents": 700000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "drainage",
+      "group": "Groundworks",
+      "label": "Drainage / soakaway",
+      "smallCents": 120000,
+      "mediumCents": 240000,
+      "largeCents": 450000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "site-clearance",
+      "group": "Groundworks",
+      "label": "Site clearance and strip",
+      "smallCents": 80000,
+      "mediumCents": 160000,
+      "largeCents": 320000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "hardcore",
+      "group": "Groundworks",
+      "label": "Hardcore and sub-base",
+      "smallCents": 90000,
+      "mediumCents": 180000,
+      "largeCents": 350000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "painting-exterior-trim",
+      "group": "Painting and decorating",
+      "label": "Exterior woodwork painting",
+      "smallCents": 45000,
+      "mediumCents": 90000,
+      "largeCents": 160000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "wallpaper",
+      "group": "Painting and decorating",
+      "label": "Wallpaper hanging",
+      "smallCents": 28000,
+      "mediumCents": 55000,
+      "largeCents": 95000,
+      "unitNote": "per room",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "render-repair",
+      "group": "Plastering and rendering",
+      "label": "External render repair",
+      "smallCents": 45000,
+      "mediumCents": 95000,
+      "largeCents": 180000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "floor-sand",
+      "group": "Flooring",
+      "label": "Floor sanding and sealing",
+      "smallCents": 180000,
+      "mediumCents": 320000,
+      "largeCents": 550000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "floor-engineered",
+      "group": "Flooring",
+      "label": "Engineered wood flooring",
+      "smallCents": 280000,
+      "mediumCents": 520000,
+      "largeCents": 900000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "window-repair",
+      "group": "Doors and windows",
+      "label": "Window repair / draught seal",
+      "smallCents": 12000,
+      "mediumCents": 22000,
+      "largeCents": 38000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "patio-door",
+      "group": "Doors and windows",
+      "label": "Patio / sliding door",
+      "smallCents": 180000,
+      "mediumCents": 280000,
+      "largeCents": 420000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "insulation-external",
+      "group": "Insulation",
+      "label": "External wall insulation",
+      "smallCents": 850000,
+      "mediumCents": 1400000,
+      "largeCents": 2200000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
+    },
+    {
+      "id": "gutter-guard",
+      "group": "Gutters, fascia and soffit",
+      "label": "Gutter guards",
+      "smallCents": 18000,
+      "mediumCents": 32000,
+      "largeCents": 55000,
+      "unitNote": "guide price for a typical job",
+      "sample": true,
+      "calculator": null
     }
   ],
   "calculators": {
@@ -939,7 +1423,7 @@
     {
       "id": "access",
       "category": "General",
-      "label": "Access difficulty \u2014 narrow or steep",
+      "label": "Access difficulty — narrow or steep",
       "kind": "fixed",
       "amountCents": 30000,
       "percent": 0,
@@ -979,7 +1463,7 @@
     {
       "id": "waste-extra",
       "category": "General",
-      "label": "Waste disposal \u2014 extra",
+      "label": "Waste disposal — extra",
       "kind": "fixed",
       "amountCents": 35000,
       "percent": 0,
@@ -1099,7 +1583,7 @@
     {
       "id": "fascia-rot",
       "category": "Roofing",
-      "label": "Fascia rot \u2014 worse than visible",
+      "label": "Fascia rot — worse than visible",
       "kind": "fixed",
       "amountCents": 60000,
       "percent": 0,
@@ -1169,7 +1653,7 @@
     {
       "id": "poor-ground",
       "category": "Extensions",
-      "label": "Ground conditions poor \u2014 extra foundation",
+      "label": "Ground conditions poor — extra foundation",
       "kind": "fixed",
       "amountCents": 180000,
       "percent": 0,
@@ -1369,7 +1853,7 @@
     {
       "id": "extra-tiles",
       "category": "Interior",
-      "label": "Old tiles removal \u2014 extra layers",
+      "label": "Old tiles removal — extra layers",
       "kind": "fixed",
       "amountCents": 32000,
       "percent": 0,
@@ -1379,7 +1863,7 @@
     {
       "id": "screed",
       "category": "Interior",
-      "label": "Floor not level \u2014 screed needed",
+      "label": "Floor not level — screed needed",
       "kind": "fixed",
       "amountCents": 55000,
       "percent": 0,
@@ -1429,7 +1913,7 @@
     {
       "id": "high-ceilings",
       "category": "Interior",
-      "label": "High ceilings \u2014 extra paint",
+      "label": "High ceilings — extra paint",
       "kind": "fixed",
       "amountCents": 28000,
       "percent": 0,
@@ -1479,7 +1963,7 @@
     {
       "id": "uneven-ground",
       "category": "Outdoor",
-      "label": "Ground levels uneven \u2014 extra preparation",
+      "label": "Ground levels uneven — extra preparation",
       "kind": "fixed",
       "amountCents": 45000,
       "percent": 0,
@@ -1489,7 +1973,7 @@
     {
       "id": "tree-roots",
       "category": "Outdoor",
-      "label": "Tree roots \u2014 removal and treatment",
+      "label": "Tree roots — removal and treatment",
       "kind": "fixed",
       "amountCents": 60000,
       "percent": 0,
@@ -1509,7 +1993,7 @@
     {
       "id": "poor-subbase",
       "category": "Outdoor",
-      "label": "Poor sub-base \u2014 extra hardcore",
+      "label": "Poor sub-base — extra hardcore",
       "kind": "fixed",
       "amountCents": 48000,
       "percent": 0,
@@ -1569,7 +2053,7 @@
     {
       "id": "clay",
       "category": "Outdoor",
-      "label": "Soil disposal \u2014 heavy clay",
+      "label": "Soil disposal — heavy clay",
       "kind": "fixed",
       "amountCents": 35000,
       "percent": 0,
@@ -1692,6 +2176,56 @@
       "label": "Engineer / surveyor fee",
       "kind": "fixed",
       "amountCents": 60000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "carpentry-rot",
+      "category": "Carpentry",
+      "label": "Rotten timber replacement",
+      "kind": "fixed",
+      "amountCents": 45000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "plumbing-isolation",
+      "category": "Plumbing",
+      "label": "Isolation valves / extra fittings",
+      "kind": "fixed",
+      "amountCents": 18000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "electrical-cert",
+      "category": "Electrical",
+      "label": "Electrical cert / extra circuit",
+      "kind": "fixed",
+      "amountCents": 25000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "ground-spoil",
+      "category": "Outdoor",
+      "label": "Spoil removal",
+      "kind": "fixed",
+      "amountCents": 35000,
+      "percent": 0,
+      "defaultOn": false,
+      "sample": true
+    },
+    {
+      "id": "tile-roof",
+      "category": "Roofing",
+      "label": "Broken roof tiles replacement",
+      "kind": "fixed",
+      "amountCents": 28000,
       "percent": 0,
       "defaultOn": false,
       "sample": true
@@ -1948,6 +2482,60 @@
       ],
       "addonId": "extra-tiles",
       "material": "Tiles",
+      "sample": true
+    },
+    {
+      "id": "kw-tile-roof",
+      "phrases": [
+        "roof tile",
+        "roof tiles",
+        "slipped tile"
+      ],
+      "addonId": "tile-roof",
+      "material": "Roof tiles",
+      "sample": true
+    },
+    {
+      "id": "kw-carpentry",
+      "phrases": [
+        "carpentry",
+        "skirting",
+        "architrave"
+      ],
+      "addonId": "carpentry-rot",
+      "material": "Carpentry",
+      "sample": true
+    },
+    {
+      "id": "kw-cylinder",
+      "phrases": [
+        "cylinder",
+        "hot water"
+      ],
+      "addonId": "plumbing-isolation",
+      "material": "Hot water",
+      "sample": true
+    },
+    {
+      "id": "kw-fuse",
+      "phrases": [
+        "fuse board",
+        "consumer unit",
+        "rewire"
+      ],
+      "addonId": "electrical-cert",
+      "material": "Electrics",
+      "sample": true
+    },
+    {
+      "id": "kw-drain",
+      "phrases": [
+        "drain",
+        "drainage",
+        "soakaway"
+      ],
+      "addonId": "drain-jetting",
+      "material": "Drainage",
       "sample": true
     }
   ]

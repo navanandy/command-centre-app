@@ -30,6 +30,7 @@ test("slate, flat roof, garden and day-rate calculators match the sample prices"
   assert.equal(calcGarden({ area: 20, rateCents: block.ratePerM2Cents, extras: [] }).totalCents, 1300000);
   assert.equal(calcGarden({ area: 20, rateCents: timber.ratePerM2Cents, extras: [] }).totalCents, 840000);
   assert.ok(book.calculators.garden.rates.some((rate) => rate.id === "steel"));
+  assert.equal(calcGarden({ area: 20, rateCents: book.calculators.garden.rates.find((rate) => rate.id === "steel").ratePerM2Cents, extras: [] }).totalCents, 1080000);
   assert.equal(calcDayRate({ tradeDays: 1, labourDays: 0, crew: 1, tradeCents: 40000, labourCents: 25000 }).totalCents, 40000);
   assert.equal(calcDayRate({ tradeDays: 2, labourDays: 1, crew: 2, tradeCents: 40000, labourCents: 25000 }).totalCents, 210000);
   const withExtras = calcSlates({
@@ -38,6 +39,38 @@ test("slate, flat roof, garden and day-rate calculators match the sample prices"
     extras: book.calculators.slate.extras.map((extra) => ({ ...extra, selected: true })),
   });
   assert.equal(withExtras.totalCents, 260000);
+});
+
+test("sample price book includes the v1 trades and the extra site trades", () => {
+  const ids = new Set(book.jobs.map((job) => job.id));
+  for (const id of [
+    "roof-replace", "roof-slates", "roof-repair", "leadwork", "ridging", "chimney-clean", "chimney-repair", "chimney-rebuild", "skylight",
+    "flat-roof-sqm", "flat-roof-torch", "flat-roof-epdm",
+    "gutters-clean", "gutters-replace", "fascia-soffit", "gutters-fascia",
+    "extension-single", "extension-double", "garage-conversion", "attic-conversion", "attic-dormer",
+    "garden-block-sm", "garden-block-med", "garden-block-lg", "garden-block-sqm",
+    "garden-timber-sm", "garden-timber-med", "garden-timber-lg", "garden-timber-sqm",
+    "garden-steel-sm", "garden-steel-med", "garden-steel-lg", "garden-steel-sqm",
+    "blockwork-found", "blockwork-walls", "blockwork-internal", "blockwork-garden",
+    "driveway-tarmac", "driveway-block", "driveway-resin", "patio-paving", "patio-decking",
+    "fencing-timber", "fencing-block", "garden-clearance", "landscaping",
+    "painting-interior", "painting-room", "bathroom", "ensuite", "kitchen",
+    "flooring-laminate", "flooring-tile", "plastering-full", "plastering-room", "tiling",
+    "insulation-wall", "insulation-attic", "dry-lining", "stud-partition",
+    "door-internal", "door-external", "windows-replace",
+    "painting-exterior", "render-exterior", "power-wash", "window-clean", "handyman",
+    "skip-hire", "scaffolding", "day-tradesman", "day-labourer", "day-mixed", "day-rate",
+    "roof-tile-replace", "carpentry-first", "plumbing-callout", "electrical-callout",
+    "groundworks", "renovation-full",
+  ]) assert.ok(ids.has(id), id);
+  const groups = new Set(book.jobs.map((job) => job.group));
+  for (const name of ["Pitched roofing", "Flat roofing", "Plumbing", "Electrical", "Carpentry", "Groundworks", "Renovations"]) {
+    assert.ok(groups.has(name), name);
+  }
+  const labels = book.jobs.map((job) => job.label.toLowerCase()).join(" ");
+  assert.equal(labels.includes("modular"), false);
+  const templateCats = new Set(pack.templates.map((item) => item.category));
+  for (const name of ["facebook", "marketplace", "donedeal", "follow-up", "won", "review"]) assert.ok(templateCats.has(name), name);
 });
 
 test("add-ons, contingency percent and keyword chips", () => {

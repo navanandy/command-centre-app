@@ -35,6 +35,7 @@ export const state = {
   installEvent: null,
   backupBanner: false,
   pricer: null,
+  moreOpen: false,
   editor: null,
   editorToken: "",
   filters: { leads: "all", leadQuery: "", docs: "all", docQuery: "", revenue: "all", templates: "all" },
@@ -146,6 +147,9 @@ function freshPricer(book) {
     notes: "",
     siteFound: "",
     siteRows: [{ id: uid(), description: "", euros: "" }],
+    jobQuery: "",
+    jobGroup: "all",
+    sizeChoice: "medium",
   };
 }
 

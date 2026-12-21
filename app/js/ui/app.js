@@ -25,6 +25,42 @@ const NAV = [
   ["templates", "Templates"],
   ["settings", "Settings"],
 ];
+const MOBILE_NAV = [
+  ["dashboard", "Home"],
+  ["leads", "Leads"],
+  ["pricer", "Pricer"],
+  ["documents", "Docs"],
+];
+const MORE_NAV = [
+  ["pricebook", "Price book"],
+  ["templates", "Templates"],
+  ["settings", "Settings"],
+];
+
+function icon(name) {
+  const paths = {
+    dashboard: "M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z",
+    leads: "M16 11a4 4 0 1 0-8 0 4 4 0 0 0 8 0zM4 20a8 8 0 0 1 16 0",
+    pricer: "M4 7h16M4 12h10M4 17h7M16 14l4 4-4 4",
+    documents: "M7 3h7l5 5v13H7zM14 3v5h5",
+    pricebook: "M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3zM5 4v16",
+    templates: "M5 5h14v4H5zM5 11h14v8H5z",
+    settings: "M12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5zM4 12h2m12 0h2M12 4v2m0 12v2",
+    more: "M6 12h.01M12 12h.01M18 12h.01",
+  };
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", "1.8");
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  path.setAttribute("d", paths[name] || paths.more);
+  svg.append(path);
+  return svg;
+}
 
 let accentSheet;
 let lastHash = "";
@@ -76,7 +112,7 @@ function restoreFocus(preserve, focusId, start, end, scroll) {
 }
 
 function applyAccent(color) {
-  const accent = sanitizeColor(color || "#3d4c59");
+  const accent = sanitizeColor(color || "#0f766e");
   const ink = contrastInk(accent);
   const css = `:root{--accent:${accent};--on-accent:${ink}}`;
   if (!accentSheet) {
@@ -98,7 +134,7 @@ function shell(route) {
 function rail(route) {
   return h("nav", { class: "rail", "aria-label": "Main" },
     h("p", { class: "brand" }, APP_CONFIG.productName),
-    ...NAV.map(([id, label]) => h("a", { href: `#/${id}`, class: route.name === id ? "is-on" : "", "aria-current": route.name === id ? "page" : null }, label)),
+    ...NAV.map(([id, label]) => h("a", { href: `#/${id}`, class: route.name === id ? "is-on" : "", "aria-current": route.name === id ? "page" : null }, icon(id), label)),
   );
 }
 
@@ -126,6 +162,7 @@ function column(route) {
   const main = h("main", { class: "main", id: "main" });
   draw(main, route);
   col.append(main, tabbar(route));
+  if (state.moreOpen) col.append(moreSheet(route));
   return col;
 }
 
@@ -158,11 +195,31 @@ function draw(main, route) {
 }
 
 function tabbar(route) {
-  return h("nav", { class: "tabbar", "aria-label": "Main" }, NAV.map(([id, label]) => h("a", {
-    href: `#/${id}`,
-    class: route.name === id ? "is-on" : "",
-    "aria-current": route.name === id ? "page" : null,
-  }, h("span", null, label))));
+  const moreOn = MORE_NAV.some(([id]) => id === route.name) || state.moreOpen;
+  return h("nav", { class: "tabbar", "aria-label": "Main" },
+    ...MOBILE_NAV.map(([id, label]) => h("a", {
+      href: `#/${id}`,
+      class: route.name === id ? "is-on" : "",
+      "aria-current": route.name === id ? "page" : null,
+      onClick: () => { state.moreOpen = false; },
+    }, icon(id), h("span", null, label))),
+    h("button", {
+      type: "button",
+      class: moreOn ? "more-btn is-on" : "more-btn",
+      "aria-expanded": state.moreOpen ? "true" : "false",
+      onClick: () => { state.moreOpen = !state.moreOpen; emit(); },
+    }, icon("more"), h("span", null, "More")),
+  );
+}
+
+function moreSheet(route) {
+  return h("nav", { class: "more-sheet", "aria-label": "More" },
+    ...MORE_NAV.map(([id, label]) => h("a", {
+      href: `#/${id}`,
+      class: route.name === id ? "is-on" : "",
+      onClick: () => { state.moreOpen = false; },
+    }, icon(id), label)),
+  );
 }
 
 function unlockDialog() {

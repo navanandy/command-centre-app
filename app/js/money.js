@@ -89,7 +89,7 @@ export function hexToRgb(hex) {
 }
 
 export function sanitizeColor(hex) {
-  return /^#[0-9a-fA-F]{6}$/.test(String(hex || "")) ? hex : "#3d4c59";
+  return /^#[0-9a-fA-F]{6}$/.test(String(hex || "")) ? hex : "#0f766e";
 }
 
 export function contrastInk(hex) {

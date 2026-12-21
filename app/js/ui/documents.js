@@ -217,10 +217,10 @@ function area(id, value, set, disabled, placeholder) {
 
 function lineEditor(doc, line, index, disabled) {
   return h("div", { class: "line-edit" },
-    h("input", { "aria-label": "Line description", value: line.description, disabled, onInput: (event) => { line.description = event.target.value; paint(); } }),
-    h("input", { "aria-label": "Quantity", inputmode: "decimal", value: line.quantity, disabled, onInput: (event) => { const parsed = eurosToCents(event.target.value); line.quantity = parsed.ok ? parsed.value : 0; paint(); } }),
-    h("input", { "aria-label": "Unit", value: line.unit, disabled, onInput: (event) => { line.unit = event.target.value; paint(); } }),
-    h("input", { "aria-label": "Unit price in euro", inputmode: "decimal", value: centsToInput(line.unitPriceCents), disabled, onInput: (event) => { const parsed = eurosToCents(event.target.value); line.unitPriceCents = parsed.cents; paint(); } }),
+    h("input", { "aria-label": "Line description", placeholder: "Description", value: line.description, disabled, onInput: (event) => { line.description = event.target.value; paint(); } }),
+    h("input", { "aria-label": "Quantity", placeholder: "Qty", inputmode: "decimal", value: line.quantity, disabled, onInput: (event) => { const parsed = eurosToCents(event.target.value); line.quantity = parsed.ok ? parsed.value : 0; paint(); } }),
+    h("input", { "aria-label": "Unit", placeholder: "Unit", value: line.unit, disabled, onInput: (event) => { line.unit = event.target.value; paint(); } }),
+    h("input", { "aria-label": "Unit price in euro", placeholder: "Price €", inputmode: "decimal", value: centsToInput(line.unitPriceCents), disabled, onInput: (event) => { const parsed = eurosToCents(event.target.value); line.unitPriceCents = parsed.cents; paint(); } }),
     h("select", { "aria-label": "VAT rate", disabled, value: String(line.vatRate), onChange: (event) => { line.vatRate = Number(event.target.value); paint(); } },
       [...VAT_PRESETS, line.vatRate].filter((rate, index, list) => list.indexOf(Number(rate)) === index).map((rate) => h("option", { value: String(rate), selected: Number(rate) === Number(line.vatRate) }, `${rate}%`))),
     h("select", { "aria-label": "Line discount", disabled, value: line.discountType, onChange: (event) => { line.discountType = event.target.value; full(); } },
